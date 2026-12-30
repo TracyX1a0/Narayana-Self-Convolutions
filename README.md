@@ -1,13 +1,8 @@
 # Self-Convolutions of Generalized Narayana Numbers
 
-Greg Dresden, Yuechen Xiao and Guanzhang Zhou | *The Fibonacci Quarterly* | January–August 2026
+Greg Dresden, Yuechen Xiao and Guanzhang Zhou | *The Fibonacci Quarterly* | 2026
 
-## My contribution
-
-- Identified coefficient patterns in self-convolution identities and developed a method for a specific recurrence case.
-- Collaborated with Professor Greg Dresden to generalize the approach to k-step Narayana sequences, extending the Fibonacci and classical Narayana cases.
-
-## Materials
+The paper derives a self-convolution identity for the classical Narayana sequence and generalizes it to the family of sequences defined by $R_n = R_{n-1} + R_{n-k}$.
 
 - [Research manuscript (PDF)](Narayana-Self-Convolutions.pdf)
 
